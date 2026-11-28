@@ -83,7 +83,7 @@ export default function App() {
           <p className="font-mono text-xs text-pretty text-muted-foreground">
             Found in {sources.map((s) => s.path).join(" · ") || "no skill folders"}
           </p>
-          <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Installed skills</h1>
+          <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Agent skills guide</h1>
           <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-pretty text-muted-foreground">
             Every agent skill on this machine: when to reach for it, how to start it, and who made it. Start
             with <span className="text-foreground">Everyday moments</span> to see which skills fit the situation
