@@ -1,4 +1,4 @@
-# Installed skills
+# Agent skills guide
 
 A small Vite + React app (shadcn/ui, Tailwind CSS v4, Geist) that finds every agent skill on the machine it runs on and shows when to reach for each one, how to start it, and who made it. Three views: everyday moments, by category, and by creator.
 
